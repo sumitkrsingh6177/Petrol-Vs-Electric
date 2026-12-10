@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Petrol vs Electric Scooters in India</title>
+<meta name="claude:search" content="A comparison page of petrol and electric scooters sold in India, with brands, models, approximate prices, sales position and a running-cost calculator. Styled like a comic book in bold red and blue with halftone dots, thick outlines and a web-line motif.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&display=swap">
+<style>
+:root{--bg:#fff4dc;--card:#fff;--tx:#10131c;--mu:#3d4660;--bd:#10131c;--pet:#d71920;--ev:#1b4fc4;--pet-bg:#ffe1e1;--ev-bg:#dce8ff;--dot:rgba(27,79,196,.16);--sh:#10131c;--hd:"Bangers",Impact,"Arial Narrow Bold",sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1230;--card:#111c44;--tx:#f3f5ff;--mu:#b4bde0;--bd:#000;--pet:#ff4048;--ev:#5b8cff;--pet-bg:#3a1424;--ev-bg:#14295f;--dot:rgba(255,64,72,.14);--sh:#d71920}}
+:root[data-theme="dark"]{--bg:#0a1230;--card:#111c44;--tx:#f3f5ff;--mu:#b4bde0;--bd:#000;--pet:#ff4048;--ev:#5b8cff;--pet-bg:#3a1424;--ev-bg:#14295f;--dot:rgba(255,64,72,.14);--sh:#d71920}
+*{box-sizing:border-box}
+body{margin:0;background-color:var(--bg);background-image:radial-gradient(var(--dot) 1.5px,transparent 1.6px);background-size:12px 12px;color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:1000px;margin:0 auto;padding:20px 16px 48px}
+h1,h2{font-family:var(--hd);font-weight:400;letter-spacing:.04em;text-transform:uppercase}
+h1{font-size:2.6rem;line-height:1.05;margin:.2em 0;color:var(--pet);text-shadow:3px 3px 0 var(--ev),5px 5px 0 var(--bd)}
+h2{font-size:1.6rem;margin:1.8em 0 .6em;display:inline-block;background:var(--ev);color:#fff;padding:2px 14px;border:3px solid var(--bd);box-shadow:4px 4px 0 var(--sh);transform:skew(-6deg)}
+.sub{color:var(--mu);margin:0;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:var(--card);border:3px solid var(--bd);border-radius:6px;padding:16px;box-shadow:6px 6px 0 var(--sh)}
+.p{border-top:10px solid var(--pet)}.e{border-top:10px solid var(--ev)}
+.card h3{margin:0 0 8px;font-family:var(--hd);font-weight:400;font-size:1.5rem;letter-spacing:.05em;text-transform:uppercase}.p h3{color:var(--pet)}.e h3{color:var(--ev)}
+.card ul{margin:0;padding-left:18px;color:var(--mu)}
+.sc{overflow-x:auto;background:var(--card);border:3px solid var(--bd);border-radius:6px;box-shadow:6px 6px 0 var(--sh)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{padding:10px 12px;text-align:left;border-bottom:2px solid var(--bd);vertical-align:top}
+th{font-family:var(--hd);font-weight:400;font-size:1rem;text-transform:uppercase;letter-spacing:.08em;background:var(--pet);color:#fff}
+tr:last-child td{border-bottom:0}
+.pe th:last-child{background:var(--ev)}.pe td:last-child{background:var(--ev-bg)}.pe td:nth-child(2){background:var(--pet-bg)}
+.tag{display:inline-block;font-size:.72rem;padding:1px 8px;border-radius:99px;background:var(--bd);color:var(--mu);margin-left:4px}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;align-items:end}
+label{font-size:.82rem;color:var(--mu);display:block;font-weight:700}
+input,select{width:100%;padding:8px;border:2px solid var(--bd);border-radius:4px;background:var(--bg);color:var(--tx);font:inherit}
+input:focus,select:focus{outline:3px solid var(--ev);outline-offset:1px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-bottom:14px}.side{border:3px solid var(--bd);border-radius:6px;padding:12px;display:grid;gap:8px}.side h3{margin:0}.res{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.res small{display:block;opacity:.9;font-size:.8rem}.res span{display:block;font-size:.9rem;margin-top:4px}
+.res div{border:3px solid var(--bd);border-radius:6px;padding:12px}.res b{font-family:var(--hd);font-weight:400;letter-spacing:.04em;font-size:1.9rem;display:block}
+.rp{background:var(--pet-bg);color:var(--pet)}.re{background:var(--ev-bg);color:var(--ev)}
+.note{font-size:.84rem;color:var(--mu);margin-top:24px}
+.tb{float:right;border:3px solid var(--bd);background:var(--pet);color:#fff;font-family:var(--hd);letter-spacing:.06em;font-size:1rem;border-radius:4px;padding:4px 12px;cursor:pointer;box-shadow:3px 3px 0 var(--sh)}
+.tb:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--sh)}
+</style>
+</head>
+<body>
+<div class="w">
+<button class="tb" id="tb" type="button">Light / Dark</button>
+<h1>Petrol vs Electric Scooters in India</h1>
+<p class="sub">Brands, models, rough prices and running cost. Data as of Dec 2026.</p>
+
+<h2>At a glance</h2>
+<div class="grid">
+<div class="card p"><h3>Petrol</h3><ul>
+<li>Lower upfront price, huge service network</li>
+<li>Refuel in 2 minutes, no range worry</li>
+<li>Roughly ₹2 per km in fuel</li>
+<li>Oct 2026: nearly 11 lakh scooters sold, up 32% year on year</li></ul></div>
+<div class="card e"><h3>Electric</h3><ul>
+<li>Much cheaper to run, about ₹0.3 per km</li>
+<li>Quiet, few moving parts, less servicing</li>
+<li>Higher price for similar performance; charging needed</li>
+<li>Nov 2026: 2.24 lakh e-2Ws registered, up 79% year on year</li></ul></div>
+</div>
+
+<h2>Side by side</h2>
+<div class="sc"><table class="pe">
+<thead><tr><th>Factor</th><th>Petrol</th><th>Electric</th></tr></thead>
+<tbody>
+<tr><td>Price (ex-showroom)</td><td>~₹70,000 to ₹1.5 lakh</td><td>~₹75,000 to ₹1.6 lakh</td></tr>
+<tr><td>Fuel / energy cost</td><td>~₹2 to 2.5 per km</td><td>~₹0.25 to 0.4 per km</td></tr>
+<tr><td>Real-world range</td><td>~250 to 400 km per tank</td><td>~80 to 180 km per charge</td></tr>
+<tr><td>Refuel / recharge</td><td>2 minutes at any pump</td><td>4 to 7 hours home charger; fast chargers faster</td></tr>
+<tr><td>Servicing</td><td>Oil, filters, plugs, belt</td><td>Minimal; battery warranty matters</td></tr>
+<tr><td>Service network</td><td>Very wide, even small towns</td><td>Strong in metros, growing elsewhere</td></tr>
+<tr><td>Resale value</td><td>Strong for Honda, TVS, Suzuki</td><td>Less certain; depends on battery health</td></tr>
+<tr><td>Subsidy / tax</td><td>Standard road tax and registration</td><td>Lower GST (5%); state EV benefits vary</td></tr>
+<tr><td>Emissions &amp; noise</td><td>Tailpipe emissions, engine noise</td><td>Zero tailpipe, near silent</td></tr>
+</tbody></table></div>
+
+<h2>Petrol scooter brands</h2>
+<div class="sc"><table>
+<thead><tr><th>Brand</th><th>Popular models</th><th>Approx. price</th><th>Standing</th></tr></thead>
+<tbody>
+<tr><td>Honda (HMSI)</td><td>Activa 110, Activa 125, Dio, Dio 125</td><td>₹75k to 1.0L</td><td>#1, 38% share (Oct 2026)</td></tr>
+<tr><td>TVS</td><td>Jupiter 110, Jupiter 125, Ntorq 125, Zest</td><td>₹72k to 1.1L</td><td>#2, 26.7% share</td></tr>
+<tr><td>Suzuki</td><td>Access 125, Avenis, Burgman Street</td><td>₹82k to 1.0L</td><td>#3, 11.1% share</td></tr>
+<tr><td>Hero MotoCorp</td><td>Destini 125, Pleasure+, Xoom 110/125</td><td>₹72k to 95k</td><td>Mid-size player</td></tr>
+<tr><td>Yamaha</td><td>Fascino 125, RayZR 125, Aerox 155</td><td>₹80k to 1.5L</td><td>Niche, sporty</td></tr>
+<tr><td>Piaggio / Vespa</td><td>Vespa, Vespa Sprint, Aprilia SR 125/160</td><td>₹1.2L to 1.9L</td><td>Premium lifestyle</td></tr>
+</tbody></table></div>
+
+<h2>Electric scooter brands</h2>
+<div class="sc"><table>
+<thead><tr><th>Brand</th><th>Popular models</th><th>Approx. price</th><th>Nov 2026 registrations</th></tr></thead>
+<tbody>
+<tr><td>TVS</td><td>iQube, Orbiter</td><td>₹95k to 1.6L</td><td>58,679 (26.2%)</td></tr>
+<tr><td>Bajaj</td><td>Chetak</td><td>₹1.0L to 1.5L</td><td>52,342 (23.4%)</td></tr>
+<tr><td>Ather</td><td>Rizta, 450 series</td><td>₹1.0L to 1.8L</td><td>32,758 (14.7%)</td></tr>
+<tr><td>Hero (Vida)</td><td>Vida VX2, Vida V2</td><td>₹74k to 1.2L</td><td>28,019 (12.5%)</td></tr>
+<tr><td>Ola Electric</td><td>S1 range</td><td>₹80k to 1.4L</td><td>8,771 (3.9%)</td></tr>
+<tr><td>Greaves (Ampere)</td><td>Nexus, Magnus, Reo</td><td>₹75k to 1.2L</td><td>Oct 2026: 10,838 (5%)</td></tr>
+<tr><td>River</td><td>Indie</td><td>~₹1.4L</td><td>Share 2.5% (Jan to Sep)</td></tr>
+<tr><td>BGauss</td><td>B8, RUV350</td><td>₹90k to 1.2L</td><td>Oct 2026: 5,554</td></tr>
+<tr><td>Honda, Suzuki, Yamaha</td><td>Activa e:, e-Access, EC-06</td><td>₹1.0L to 1.4L</td><td>About 1% combined</td></tr>
+</tbody></table></div>
+
+<h2>Choose two scooters and compare your running cost</h2>
+<div class="card">
+<div class="two">
+<div class="side"><h3 style="color:var(--pet)">Petrol scooter</h3>
+<div><label for="ps">Pick a model</label><select id="ps"></select></div>
+<div><label for="pprice">Price ₹ (edit if different)</label><input id="pprice" type="number" min="0"></div>
+<div><label for="mp">Mileage km/l</label><input id="mp" type="number" min="1"></div>
+<div><label for="pm">Servicing ₹ per year</label><input id="pm" type="number" min="0" value="3000"></div></div>
+<div class="side"><h3 style="color:var(--ev)">Electric scooter</h3>
+<div><label for="es">Pick a model</label><select id="es"></select></div>
+<div><label for="eprice">Price ₹ (edit if different)</label><input id="eprice" type="number" min="0"></div>
+<div><label for="ek">Real-world km per unit (kWh)</label><input id="ek" type="number" min="1"></div>
+<div><label for="em">Servicing ₹ per year</label><input id="em" type="number" min="0" value="1500"></div></div>
+</div>
+<div class="calc">
+<div><label for="km">Your km per month</label><input id="km" type="number" value="800" min="0"></div>
+<div><label for="yr">Years you will keep it</label><input id="yr" type="number" value="5" min="1" max="15"></div>
+<div><label for="pp">Petrol ₹/litre</label><input id="pp" type="number" value="100" min="0"></div>
+<div><label for="ep">Electricity ₹/unit</label><input id="ep" type="number" value="8" min="0"></div>
+</div>
+<div class="res">
+<div class="rp"><span id="pn">Petrol</span><b id="rp">-</b><small>fuel per month</small><span id="tp"></span></div>
+<div class="re"><span id="en">Electric</span><b id="re">-</b><small>electricity per month</small><span id="te"></span></div>
+</div>
+<p id="sv" class="sub" style="margin-top:12px"></p>
+<p class="sub" style="font-size:.82rem">Model values are estimates and fully editable. Total cost = purchase price + fuel/electricity + servicing over your years. Insurance, road tax, and EV battery replacement are not included.</p>
+</div>
+
+<p class="note">Prices are approximate ex-showroom ranges and vary by city, variant, battery plan and offers; check a dealer for exact figures. Electric registrations are Vahan data for all high-speed electric two-wheelers (mostly scooters). Petrol shares are of scooter sales in Oct 2026. Hero, Yamaha and Piaggio petrol shares and the Ampere, River and BGauss prices are rough estimates.</p>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+function f(n){return "₹"+Math.round(n).toLocaleString("en-IN")}
+var P=[["Honda Activa 110",80000,50],["Honda Activa 125",90000,47],["Honda Dio 125",92000,48],["TVS Jupiter 110",76000,50],["TVS Jupiter 125",88000,48],["TVS Ntorq 125",100000,42],["Suzuki Access 125",88000,45],["Suzuki Avenis 125",95000,45],["Suzuki Burgman Street",100000,43],["Hero Destini 125",82000,50],["Hero Pleasure+",78000,50],["Hero Xoom 110",78000,50],["Yamaha Fascino 125",85000,50],["Yamaha RayZR 125",88000,50],["Yamaha Aerox 155",150000,40],["Vespa 125",130000,40]];
+var E=[["TVS iQube",110000,25],["TVS Orbiter",100000,28],["Bajaj Chetak",120000,25],["Ather Rizta",120000,28],["Ather 450",150000,25],["Hero Vida VX2",85000,30],["Hero Vida V2",110000,27],["Ola S1 X",85000,28],["Ola S1 Pro",130000,25],["Ampere Magnus",90000,30],["River Indie",140000,25],["BGauss B8",100000,28]];
+function opts(sel,a){sel.innerHTML=a.map(function(x,i){return '<option value="'+i+'">'+x[0]+' (~'+f(x[1])+')</option>'}).join('')}
+function pick(sel,a,pr,ef){var x=a[+sel.value];$(pr).value=x[1];$(ef).value=x[2];calc()}
+function calc(){
+var km=+$("km").value||0,yr=Math.max(1,+$("yr").value||1),pp=+$("pp").value||0,ep=+$("ep").value||0;
+var mp=+$("mp").value||1,ek=+$("ek").value||1,pa=+$("pprice").value||0,ea=+$("eprice").value||0,pm=+$("pm").value||0,em=+$("em").value||0;
+var p=km/mp*pp,e=km/ek*ep;
+var tp=pa+(p*12+pm)*yr,te=ea+(e*12+em)*yr;
+$("pn").textContent=P[+$("ps").value][0];$("en").textContent=E[+$("es").value][0];
+$("rp").textContent=f(p);$("re").textContent=f(e);
+$("tp").textContent="Total over "+yr+" yr: "+f(tp)+" ("+f(p/(km||1))+"/km fuel)";
+$("te").textContent="Total over "+yr+" yr: "+f(te)+" ("+f(e/(km||1))+"/km energy)";
+var ms=(p+pm/12)-(e+em/12),gap=ea-pa,msg;
+if(ms<=0){msg="With these inputs the petrol scooter costs less to run, so electric does not pay back."}
+else{msg="Electric saves about "+f(ms)+" per month in running cost. ";
+msg+=gap>0?"The extra "+f(gap)+" upfront is recovered in about "+(gap/ms/12).toFixed(1)+" years.":"It is also cheaper to buy.";}
+msg+=" Over "+yr+" years the cheaper option is "+(te<tp?"the electric scooter by "+f(tp-te):"the petrol scooter by "+f(te-tp))+".";
+$("sv").textContent=msg;
+}
+opts($("ps"),P);opts($("es"),E);
+$("ps").addEventListener("change",function(){pick($("ps"),P,"pprice","mp")});
+$("es").addEventListener("change",function(){pick($("es"),E,"eprice","ek")});
+["km","yr","pp","ep","mp","ek","pprice","eprice","pm","em"].forEach(function(i){$(i).addEventListener("input",calc)});
+pick($("ps"),P,"pprice","mp");pick($("es"),E,"eprice","ek");
+$("tb").addEventListener("click",function(){
+var r=document.documentElement,d=window.matchMedia("(prefers-color-scheme: dark)").matches;
+var cur=r.getAttribute("data-theme")||(d?"dark":"light");
+r.setAttribute("data-theme",cur==="dark"?"light":"dark");
+});
+})();
+</script>
+</body>
+</html>
